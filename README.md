@@ -65,6 +65,16 @@ Soy técnico en infraestructura de redes trabajando como **NOC Engineer** en un 
 
 ---
 
+## 🐍 Contribuciones / Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FranSeba/FranSeba/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FranSeba/FranSeba/output/github-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/FranSeba/FranSeba/output/github-snake.svg">
+</picture>
+
+---
+
 ## 📊 Estadísticas / Stats
 
 <div align="center">
