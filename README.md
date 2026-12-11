@@ -15,7 +15,6 @@ Soy técnico en infraestructura de redes trabajando como **NOC Engineer** en un 
 - 🤖 Automatización de workflows del ISP con **n8n** integrado con APIs internas y Google Workspace
 - 🐳 Administración de servicios en **Docker** y contenedores **LXC** sobre Linux
 - 🐍 Scripting en **Python** y **Bash** para operaciones y automatización de red
-- 📡 Provisioning automático de ONUs GPON
 - 🔎 Observabilidad con **OpenObserve**: eventos de red en tiempo real, alertas BIP8/SFP
 
 > *"Todo lo que se puede automatizar, se debe automatizar."*
@@ -62,7 +61,6 @@ Soy técnico en infraestructura de redes trabajando como **NOC Engineer** en un 
 | 🔔 **Sistema de Eventos NOC** | Detección en tiempo real de caídas de PON, inestabilidad, alertas BIP8 y degradación de SFP | Node.js · PM2 · OpenObserve |
 | 🤖 **Automatizaciones ISP** | Workflows para tickets automáticos a clientes atenuados, reportes diarios y sincronización con Google Sheets | n8n · Python · Apps Script |
 | 📊 **Templates Zabbix OLT** | Templates SNMP custom para OLTs TP-Link con DDM de SFP por WALK, señal TX/RX de ONUs y detección de problemas GPON | Zabbix · SNMP · MIBs |
-| 📡 **Provisioner GPON** | Provisioning automático de ONUs con cron jobs y validación de datos | Bash · LXC · Python |
 | 🗺️ **Mapa de Módulos PON** | Visualización de cajas y módulos por puerto PON para operaciones de campo | Node.js · Express |
 
 ---
